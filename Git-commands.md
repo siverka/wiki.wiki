@@ -1,4 +1,4 @@
-# Git
+# Git commands
 
 ### Setup
 	git config --global user.name "user name"
