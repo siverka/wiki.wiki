@@ -1,32 +1,50 @@
 # Git commands
+### Contents:
+* [Setup](#setup)
+* [Список всех настроек](#settings_list)
+* [Clone repo](#clone_repo)
+* [Инициализация локального репозитория](#init)
+* [Добавить локальный репозиторий в GitHub](#add_local_repo)
+* [File actions](#file_actions)
+* [Stage](#stage)
+* [Commit](#commit)
+* [Pull](#pull)
+* [Push](#push)
+* [History](#history)
+* [Branches](#branches)
+* [Checkout](#checkout)
+* [Revert](#revert)
+* [Clean](#clean)
+* [SSH](#ssh)
 
-### Setup
+
+### Setup <a name="setup"></a>
 	git config --global user.name "user name"
 	git config --global user.email "user email"
 	git congig --global core.editor "sublime"
 	git config diff.tool winmerge
 	git config --global color.ui true
 
-### Список всех настроек
+### Список всех настроек <a name="settings_list"></a>
 	git config --global --list
 	
 	
-### Clone repo
+### Clone repo <a name="clone_repo"></a>
 	git clone https://github.com/siverka/github-demo.git
 	git clone https://github.com/libgit2/libgit2 mylibgit
 
-### Инициализация локального репозитория `project-name`, находимся в самой папке:
+### Инициализация локального репозитория `project-name`, находимся в самой папке: <a name="init"></a>
 	git init
 	git init project-name
 
-### Добавить локальный репозиторий в GitHub:
+### Добавить локальный репозиторий в GitHub: <a name="add_local_repo"></a>
 * создать на GitHub'е репозиторий, запомнить его repo_url
 * в командной строке из локального репозиторий:  
     `git remote add origin repo_url`
 * запушить:  
     `git push origin master`
 
-### File actions
+### File actions <a name="file_actions"></a>
 * Переименовать, переместить
 	`git mv file file1`
 * Удалить
@@ -39,7 +57,7 @@
         `git rm log/\*.log`
 
 
-### Stage
+### Stage <a name="stage"></a>
 * Stage file
 	`git add file_name`
 * Stage all untracked files:
@@ -57,7 +75,7 @@
 * Откатить до коммита `commit-id` (`commit-id` станет последним коммитом), удаляет все изменения, относящиеся к коммитам после `commit-id`
 	`git reset --hard <commit-id>`
 
-### Commit
+### Commit <a name="commit"></a>
 * Commit file
 	`git commit -m 'Comment text'`
 * Добавить и закоммитить одной командой
@@ -69,16 +87,16 @@
 	`git commit --amend`
 
 
-### Pull
+### Pull <a name="pull"></a>
 `origin` - remote repository, `master` - master branch of the remote repository
 	`git pull origin master`
 
-### Push 
+### Push <a name="push"></a>
 `origin` - remote repository, `master` - master branch of the local repository
 	`git push origin master`
 
 
-### History
+### History <a name="history"></a>
 * номер коммита и сообщение:
     `git log --oneline`
 * история коммитов файла `filename`:
@@ -103,7 +121,7 @@
     `git log --grep="regular_expression"`
 
 	
-### Branches
+### Branches <a name="branches"></a>
 * Список всех имеющихся веток, * отмечена ветка, в которой сейчас находимся
     `git branch`
 * Создать ветку
@@ -126,7 +144,7 @@
     `git branch --no-merged`
 
 
-### Checkout
+### Checkout <a name="checkout"></a>
 * привести все файлы в рабочей директории к состоянию, в котором они были на момент коммита `commit-id`
     `git checkout <commit-id>`
 * привести файл filename к состоянию в котором он был на момент коммита `commit-id`, меняет состояние индекса (в status будет видно, что файл `filename` был изменен)
@@ -137,11 +155,11 @@
     `git checkout <commit-id> <filename>`
     `закоммитить изменения`
 
-### Revert
+### Revert <a name="revert"></a>
 реверт текущего коммита:
     `git revert HEAD`
 
-### Clean
+### Clean <a name="clean"></a>
 Удаляет неотслеживаемые файлы из рабочей директории, но не удаляет ignored файлы
 * покажет, какие файлы будут удалены, если вызвать clean, но на самом деле не удалит их, некое preview
     `git clean -n`
@@ -155,7 +173,7 @@
     `git clean -xf`
 
 
-### SSH
+### SSH <a name="ssh"></a>
 * [Windows](https://support.automaticsync.com/hc/en-us/articles/202357115-Generating-an-SSH-Key-on-Windows)
 * Mac:
 	* generate ssh key pair  
