@@ -1,1 +1,14 @@
-HTML - Hyper Text Markup Language
+**HTML** - HyperText Markup Language
+
+Разметка текста - это добавление меток, которые обозначают, какой именно смысл (заголовок, курсив и т.д.) имеет тот или иной кусок текста.
+
+    <!DOCTYPE html> <!-- Объявление формата документа -->
+    <html>
+    <head> <!-- Техническая информация о документе, не визуализируется -->
+        <meta name = "robots" content = "index, follow">
+        <title>Hello World!</title> <!-- То, что показывается в заголовке окна -->
+    </head>
+    <body> <!-- Основная часть документа -->
+        <h1> Hello World! </h1>
+    </body>
+    </html>
