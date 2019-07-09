@@ -10,4 +10,27 @@
 * _Взаимодействие с пользователем_
 * _Выполнение кода на Javascript_
 
-![browser](Browser_components.png)
+## Компоненты
+<img src="https://github.com/siverka/wiki/blob/master/Browser_components.png" width="50%" height="50%"/>
+
+
+* _Networking_ отвечает за взаимодействие с сервером, загружает страницу
+* _Rendering engine_ занимается анализом и визуализацией страницы
+* _Javascript interpreter_ занимается выполнением Javascript кода
+* _UI Backend_ - это набор визуальных элементов (кнопок, ссылок, выпадающих меню и т.д.), при помощи которых формируется пользовательский интерфейс
+* _Browser engine_ - основное ядро, которое связывает все остальные элементы
+* _Data Persistence_ - хранилище данных (кэш и т.д.)
+* _User Interface_ - интерфейс самого браузера (окно, меню, toolbar и т.д.)
+
+Страницы в формате HTML (HyperText Markup Language) передаются по HTTP (HyperText Transfer Protocol) откуда-то (сервер, локальная папка) в браузер
+
+
+
+
+
+
+
+
+
+
+
