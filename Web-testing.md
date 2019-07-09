@@ -10,4 +10,4 @@
 * _Взаимодействие с пользователем_
 * _Выполнение кода на Javascript_
 
-[[Browser_components.png]]
+![browser](Browser_components.png)
