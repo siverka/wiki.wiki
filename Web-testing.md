@@ -10,3 +10,4 @@
 * _Взаимодействие с пользователем_
 * _Выполнение кода на Javascript_
 
+![Browser components](wiki/Browser_components.png)
