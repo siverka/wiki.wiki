@@ -3,6 +3,7 @@
 * [Тестирование разметки страницы (HTML)](#html-testing)
 * [Тестирование текстового содержимого страницы](#text-content-testing)
 * [Тестирование ссылок](#link-testing)
+* [Тестирование локализации](#localization-testing)
 
 ## Внутреннее устройство браузера <a name="how-browsers-work"></a>
 <details>
