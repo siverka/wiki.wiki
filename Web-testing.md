@@ -6,7 +6,7 @@
 * [Тестирование локализации](#localization-testing)
 * [Тестирование адресов](#address-testing)
 * [Что происходит с запросом на сервере](#request-journey)
-* [Генерация полезной нагрузки] (#payload-generation)
+* [Генерация полезной нагрузки](#payload-generation)
 
 
 ## Внутреннее устройство браузера <a name="how-browsers-work"></a>
